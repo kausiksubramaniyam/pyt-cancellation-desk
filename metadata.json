@@ -1,0 +1,6 @@
+{
+  "name": "Pickyourtrail Cancellation & Refund Desk",
+  "description": "Operational cancellation processing, supplier policy audit, FX conversion, and refund vs. credit note calculator for Pickyourtrail support teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
